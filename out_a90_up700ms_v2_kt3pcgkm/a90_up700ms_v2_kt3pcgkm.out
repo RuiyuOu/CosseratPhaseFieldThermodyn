@@ -148,3 +148,152 @@ Option left: name:-tstop value: 1400 source: command line
 Option left: name:-v value: 0 source: command line
 Option left: name:-vc value: 2 source: command line
 Option left: name:-vtkevery value: 10 source: command line
+[22:33:06] HOST c151415 | AMD EPYC 9654 96-Core Processor | job 11054410 cpus 130,142,148,163-165,171-174,177,179-182,184,322,334,340,355-357,363-366,369,371-374,376 = 16 physical cores for 16 ranks | load 345.65 334.40 321.06 | step 3100
+[22:33:06] code version 8.0
+[22:33:06] solver frozen: files match SOLVER_SHA256
+[22:33:06] /nas/longleaf/rhel9/apps/openmpi/5.0.6/gcc12/bin/mpiexec -n 16 --bind-to none FreeFem++-mpi cosserat_kwc_v2_mpi.edp (16 ranks)
+restart: out_a90_up700ms_v2_kt3pcgkm/a90_up700ms_v2_kt3pcgkm_ck.txt.manifest -> generation out_a90_up700ms_v2_kt3pcgkm/a90_up700ms_v2_kt3pcgkm_ck.txt.g3100_0 (step 3100)
+GND measure: Cermelli-Gurtin g = c/Jp (planar curl of Fp), rho_G = |g|/b, no reference subtraction
+plate impact: up=0 ut=0.7 um/ns  j=0 um^2  muc=754  dt=0.01  steps=6100  nt=58391  ndof=263775  MPI ranks=16 (rank-0 subdomain nt=3795)
+multiplier / dual flux read from out_a90_up700ms_v2_kt3pcgkm/a90_up700ms_v2_kt3pcgkm_ck.txt.g3100_0.mult
+rho_M read from out_a90_up700ms_v2_kt3pcgkm/a90_up700ms_v2_kt3pcgkm_ck.txt.g3100_0.rhoM
+plate ledger read from out_a90_up700ms_v2_kt3pcgkm/a90_up700ms_v2_kt3pcgkm_ck.txt.g3100_0.plate (layout PLATEv2): W_plate 219.104, audit baseline 2.10546e-05, state 2
+restarted from out_a90_up700ms_v2_kt3pcgkm/a90_up700ms_v2_kt3pcgkm_ck.txt.g3100_0 at step 3100 t=30
+bckin: prescribed-dof kinematics reset on restart (max |v| 0, max |a| 0 before)
+step 3150 t=30.5 it=12 KE=0.00141532 Wext=0 res=-219.175 maxslip=0.807412 dTmax=775.52  wall=616.087 s (cpu 588.71 s)
+step 3200 t=31 it=11 KE=0.00189613 Wext=0 res=-219.175 maxslip=0.807412 dTmax=773.02  wall=1183.6 s (cpu 1128.38 s)
+step 3250 t=31.5 it=12 KE=0.00198948 Wext=0 res=-219.175 maxslip=0.807412 dTmax=770.581  wall=1742.03 s (cpu 1658.79 s)
+step 3300 t=32 it=13 KE=0.00178938 Wext=0 res=-219.175 maxslip=0.807412 dTmax=768.2  wall=2302.98 s (cpu 2192.99 s)
+step 3350 t=32.5 it=12 KE=0.00149406 Wext=0 res=-219.175 maxslip=0.807412 dTmax=765.875  wall=2856.66 s (cpu 2719 s)
+step 3400 t=33 it=13 KE=0.000904384 Wext=0 res=-219.175 maxslip=0.807413 dTmax=763.606  wall=3456.25 s (cpu 3287.43 s)
+step 3450 t=33.5 it=12 KE=0.00029212 Wext=0 res=-219.175 maxslip=0.807415 dTmax=761.389  wall=4071.97 s (cpu 3864.14 s)
+step 3500 t=34 it=12 KE=0.000114247 Wext=0 res=-219.175 maxslip=0.807415 dTmax=759.225  wall=4668.19 s (cpu 4427.6 s)
+step 3550 t=34.5 it=11 KE=0.000470114 Wext=0 res=-219.175 maxslip=0.807415 dTmax=757.11  wall=5266.11 s (cpu 4997.18 s)
+step 3600 t=35 it=11 KE=0.000908517 Wext=0 res=-219.175 maxslip=0.807415 dTmax=755.044  wall=5861.65 s (cpu 5564.94 s)
+step 3650 t=35.5 it=11 KE=0.00123545 Wext=0 res=-219.175 maxslip=0.807415 dTmax=753.026  wall=6439.88 s (cpu 6115.98 s)
+step 3700 t=36 it=10 KE=0.00152811 Wext=0 res=-219.175 maxslip=0.807415 dTmax=751.053  wall=7023.48 s (cpu 6673.27 s)
+step 3750 t=36.5 it=14 KE=0.00173449 Wext=0 res=-219.175 maxslip=0.807415 dTmax=749.125  wall=7610.17 s (cpu 7232.35 s)
+step 3800 t=37 it=12 KE=0.00150773 Wext=0 res=-219.175 maxslip=0.807415 dTmax=747.24  wall=8179.15 s (cpu 7769.7 s)
+step 3850 t=37.5 it=12 KE=0.000948342 Wext=0 res=-219.175 maxslip=0.807415 dTmax=745.397  wall=8751.92 s (cpu 8308.88 s)
+step 3900 t=38 it=14 KE=0.000460371 Wext=0 res=-219.175 maxslip=0.807415 dTmax=743.594  wall=9340.5 s (cpu 8864.75 s)
+step 3950 t=38.5 it=13 KE=0.00025809 Wext=0 res=-219.175 maxslip=0.807415 dTmax=741.836  wall=9900.71 s (cpu 9396.43 s)
+step 4000 t=39 it=12 KE=0.000232179 Wext=0 res=-219.175 maxslip=0.807415 dTmax=740.12  wall=10440.4 s (cpu 9906.61 s)
+step 4050 t=39.5 it=11 KE=0.000372591 Wext=0 res=-219.175 maxslip=0.807415 dTmax=738.441  wall=10983.6 s (cpu 10422.6 s)
+step 4100 t=40 it=11 KE=0.000778772 Wext=0 res=-219.175 maxslip=0.807415 dTmax=736.799  wall=11542.9 s (cpu 10953.8 s)
+step 4150 t=40.5 it=11 KE=0.00125092 Wext=0 res=-219.175 maxslip=0.807415 dTmax=735.193  wall=12092.5 s (cpu 11473.9 s)
+step 4200 t=41 it=13 KE=0.00141981 Wext=0 res=-219.175 maxslip=0.807415 dTmax=733.621  wall=12607.5 s (cpu 11962.6 s)
+step 4250 t=41.5 it=12 KE=0.00125386 Wext=0 res=-219.175 maxslip=0.807415 dTmax=732.083  wall=13135.8 s (cpu 12464.7 s)
+step 4300 t=42 it=11 KE=0.00101356 Wext=0 res=-219.175 maxslip=0.807415 dTmax=730.578  wall=13648.6 s (cpu 12950.9 s)
+step 4350 t=42.5 it=11 KE=0.000738944 Wext=0 res=-219.175 maxslip=0.807415 dTmax=729.105  wall=14213 s (cpu 13488.1 s)
+step 4400 t=43 it=11 KE=0.000339164 Wext=0 res=-219.175 maxslip=0.807415 dTmax=727.663  wall=14808.7 s (cpu 14055.8 s)
+step 4450 t=43.5 it=12 KE=5.60762e-05 Wext=0 res=-219.175 maxslip=0.807415 dTmax=726.252  wall=15407.8 s (cpu 14626.9 s)
+step 4500 t=44 it=11 KE=0.000155445 Wext=0 res=-219.175 maxslip=0.807415 dTmax=724.87  wall=16003.6 s (cpu 15196.6 s)
+step 4550 t=44.5 it=11 KE=0.000539363 Wext=0 res=-219.175 maxslip=0.807415 dTmax=723.524  wall=16560.1 s (cpu 15725.3 s)
+step 4600 t=45 it=10 KE=0.000835816 Wext=0 res=-219.175 maxslip=0.807415 dTmax=722.207  wall=17129.1 s (cpu 16266.9 s)
+step 4650 t=45.5 it=12 KE=0.00102186 Wext=0 res=-219.175 maxslip=0.807416 dTmax=720.918  wall=17708.5 s (cpu 16820.6 s)
+step 4700 t=46 it=10 KE=0.00114283 Wext=0 res=-219.175 maxslip=0.807416 dTmax=719.656  wall=18267.4 s (cpu 17353.8 s)
+step 4750 t=46.5 it=13 KE=0.00109528 Wext=0 res=-219.175 maxslip=0.807416 dTmax=718.42  wall=18810.1 s (cpu 17870.7 s)
+step 4800 t=47 it=12 KE=0.000741044 Wext=0 res=-219.175 maxslip=0.807416 dTmax=717.208  wall=19361.9 s (cpu 18397.7 s)
+step 4850 t=47.5 it=9 KE=0.000354928 Wext=0 res=-219.175 maxslip=0.807416 dTmax=716.022  wall=19920.6 s (cpu 18929.6 s)
+step 4900 t=48 it=12 KE=0.000180334 Wext=0 res=-219.175 maxslip=0.807415 dTmax=714.859  wall=20473.7 s (cpu 19457 s)
+step 4950 t=48.5 it=11 KE=0.000163097 Wext=0 res=-219.175 maxslip=0.807415 dTmax=713.721  wall=21011.4 s (cpu 19970.5 s)
+step 5000 t=49 it=11 KE=0.000207744 Wext=0 res=-219.175 maxslip=0.807415 dTmax=712.613  wall=21562.1 s (cpu 20496.3 s)
+step 5050 t=49.5 it=11 KE=0.000436318 Wext=0 res=-219.175 maxslip=0.807415 dTmax=711.528  wall=22107.3 s (cpu 21015 s)
+step 5100 t=50 it=12 KE=0.000812316 Wext=0 res=-219.175 maxslip=0.807415 dTmax=710.464  wall=22657.5 s (cpu 21540.8 s)
+step 5150 t=50.5 it=10 KE=0.0010093 Wext=0 res=-219.175 maxslip=0.807415 dTmax=709.421  wall=23212.7 s (cpu 22070.7 s)
+step 5200 t=51 it=12 KE=0.000896348 Wext=0 res=-219.175 maxslip=0.807415 dTmax=708.399  wall=23791 s (cpu 22623.2 s)
+step 5250 t=51.5 it=12 KE=0.000694905 Wext=0 res=-219.175 maxslip=0.807415 dTmax=707.397  wall=24377.7 s (cpu 23185 s)
+step 5300 t=52 it=11 KE=0.000531587 Wext=0 res=-219.175 maxslip=0.807415 dTmax=706.414  wall=24982 s (cpu 23762.4 s)
+step 5350 t=52.5 it=11 KE=0.000296037 Wext=0 res=-219.175 maxslip=0.807416 dTmax=705.453  wall=25586.4 s (cpu 24338.3 s)
+step 5400 t=53 it=12 KE=5.61066e-05 Wext=0 res=-219.175 maxslip=0.807416 dTmax=704.517  wall=26196.2 s (cpu 24920.3 s)
+step 5450 t=53.5 it=11 KE=5.88779e-05 Wext=0 res=-219.175 maxslip=0.807416 dTmax=703.598  wall=26798.6 s (cpu 25493.5 s)
+step 5500 t=54 it=11 KE=0.000312724 Wext=0 res=-219.175 maxslip=0.807416 dTmax=702.697  wall=27393.9 s (cpu 26062.9 s)
+step 5550 t=54.5 it=11 KE=0.000559033 Wext=0 res=-219.175 maxslip=0.807416 dTmax=701.822  wall=28009 s (cpu 26650 s)
+step 5600 t=55 it=13 KE=0.000694092 Wext=0 res=-219.175 maxslip=0.807416 dTmax=700.963  wall=28688.8 s (cpu 27300.1 s)
+step 5650 t=55.5 it=11 KE=0.000785534 Wext=0 res=-219.175 maxslip=0.807416 dTmax=700.119  wall=29339.3 s (cpu 27922.6 s)
+step 5700 t=56 it=12 KE=0.000782347 Wext=0 res=-219.175 maxslip=0.807416 dTmax=699.292  wall=29962.9 s (cpu 28518.3 s)
+step 5750 t=56.5 it=12 KE=0.000566985 Wext=0 res=-219.175 maxslip=0.807416 dTmax=698.48  wall=30590.6 s (cpu 29117.9 s)
+step 5800 t=57 it=12 KE=0.00028014 Wext=0 res=-219.175 maxslip=0.807416 dTmax=697.684  wall=31173.3 s (cpu 29674.3 s)
+step 5850 t=57.5 it=11 KE=0.00012017 Wext=0 res=-219.175 maxslip=0.807416 dTmax=696.906  wall=31768.5 s (cpu 30241.8 s)
+step 5900 t=58 it=11 KE=0.000109278 Wext=0 res=-219.175 maxslip=0.807416 dTmax=696.147  wall=32357.6 s (cpu 30802.2 s)
+step 5950 t=58.5 it=11 KE=0.000143492 Wext=0 res=-219.175 maxslip=0.807416 dTmax=695.401  wall=32932.7 s (cpu 31349.5 s)
+step 6000 t=59 it=11 KE=0.000272029 Wext=0 res=-219.175 maxslip=0.807416 dTmax=694.668  wall=33517.8 s (cpu 31906.1 s)
+step 6050 t=59.5 it=11 KE=0.000508768 Wext=0 res=-219.175 maxslip=0.807416 dTmax=693.949  wall=34095.3 s (cpu 32454.2 s)
+step 6100 t=60 it=12 KE=0.000696835 Wext=0 res=-219.175 maxslip=0.807416 dTmax=693.25  wall=34682.5 s (cpu 33009.7 s)
+accepted steps: largest local residual 7.23934e-15 (robust loop), 9.99914e-15 (polish); largest slip stress ratio |tau|/(f tau_c) 13.3847, steps with a ratio above 300 (where the capped slip law differs from the exact one): 0
+phase-field linear solve (r8b): projected CG (CG + Jacobi on the eliminated system), CG iterations 0, CG solves redone directly 0, steps repeated with the previous solver 0
+fast assembly (r8, -fastasm 1): phase 9000, element means 43327, linear operators 9000 calls; 1229 compared with the forms (-fastcheck 50), largest relative difference 1.16296e-12
+fast assembly: largest matrix check deviation 2.32654e-16 (limit 1e-9; rank 0)
+branch guard (-betamax 45 deg): largest |beta| at accepted steps 0.213251 deg; rejected iterates 0, rejected steps 0
+final-state checks: rejected for the global residual, the constraint or admissibility 0
+local acceptance test (-localtol 1e-10): largest residual 9.99914e-15, rejections 0; slip law exact (no cap)
+spatial power split, loaded steps 3101..6100 of this launch (every step of the run: <out>_power.csv): plastic work with centroid driving forces 0.0215571, with their Gauss-point mean 0.0215089; net difference 0.00223335 and element-by-element sum |P_q - P_c| 0.117319 of sum |P_c| (largest per step 0.00903169, 0.150649); largest |<tau>_q - tau_c| / max |tau_c| 0.241221
+second retries with the exact KWC Hessian (-retrytan -1): 0, converged 0
+local update (-localcold 0): largest local residual left by any call 1e-14 (increment units), local updates restarted from zero increments 0
+done. wall time 34685.4 s (cpu 33012.1 s);  unconverged steps 0, retries 0, line-search halvings 8614, steps converged on du only (residual floor) 0, ILU factorizations 37327, GMRES fallbacks 0 (max GMRES residual 9.99993e-11)
+safeguard counters: det F bound rejections 0, branch-guard rejections 0, stagnation abandons 0, line-search failures 0, phase-field failures 0, bound-pinned node-iterations 0, SSD-floor steps 3000 (elements 735397, stored-energy credit 1.19613e-09), storage-cap steps 0 (elements 0, stored energy withheld 0), W_plate 219.104
+WARNING! There are options you set that were not used!
+WARNING! could be spelling mistake, etc!
+There are 62 unused database options. They are:
+Option left: name:-almc value: 4 source: command line
+Option left: name:-asm value: 1 source: command line
+Option left: name:-betamax value: 0.785398 source: command line
+Option left: name:-c2m value: 10 source: command line
+Option left: name:-ca value: 3.16227766 source: command line
+Option left: name:-cd value: 100 source: command line
+Option left: name:-ckevery value: 50 source: command line
+Option left: name:-ckroll value: 20 source: command line
+Option left: name:-diag value: 1 source: command line
+Option left: name:-dt value: 0.01 source: command line
+Option left: name:-el_sub_pc_type value: ilu source: code
+Option left: name:-etaphi value: 0.1 source: command line
+Option left: name:-etaphimin value: 1e-2 source: command line
+Option left: name:-etastar value: 1 source: command line
+Option left: name:-f0 value: 0.005944 source: command line
+Option left: name:-j value: 0 source: command line
+Option left: name:-jmin value: 0.1 source: command line
+Option left: name:-k0 value: 0 source: command line
+Option left: name:-kmtd value: 4.1535e-4 source: command line
+Option left: name:-kmtk value: 0.0228 source: command line
+Option left: name:-kp value: 5.0 source: command line
+Option left: name:-kwca value: 0.10 source: command line
+Option left: name:-kwcd value: 5e-4 source: command line
+Option left: name:-kwcs value: 1.05 source: command line
+Option left: name:-kwctan value: 3 source: command line
+Option left: name:-lintol value: 1e-10 source: command line
+Option left: name:-localtol value: 1e-10 source: command line
+Option left: name:-lsmax value: 6 source: command line
+Option left: name:-maxit value: 40 source: command line
+Option left: name:-maxitretry value: 80 source: command line
+Option left: name:-muc value: 754 source: command line
+Option left: name:-nlocal value: 30 source: command line
+Option left: name:-npexpect value: 16 source: command line
+Option left: name:-nrelax value: 100 source: command line
+Option left: name:-nw (no value) source: command line
+Option left: name:-out value: out_a90_up700ms_v2_kt3pcgkm/a90_up700ms_v2_kt3pcgkm source: command line
+Option left: name:-phikkt value: 1e-8 source: command line
+Option left: name:-phimaxit value: 40 source: command line
+Option left: name:-phitol value: 1e-10 source: command line
+Option left: name:-pistonup value: 0 source: command line
+Option left: name:-pistonut value: 0.7 source: command line
+Option left: name:-polish value: 20 source: command line
+Option left: name:-precevery value: 0 source: command line
+Option left: name:-pth value: 2.0 source: command line
+Option left: name:-ptr value: 0.5 source: command line
+Option left: name:-qphi value: 100e3 source: command line
+Option left: name:-resfloor value: 1e-8 source: command line
+Option left: name:-restart value: out_a90_up700ms_v2_kt3pcgkm/a90_up700ms_v2_kt3pcgkm_ck.txt source: command line
+Option left: name:-rhofcut value: 1e4 source: command line
+Option left: name:-rhommin value: 1 source: command line
+Option left: name:-rhomsat value: 100 source: command line
+Option left: name:-slipexact value: 1 source: command line
+Option left: name:-softmin value: 0.01 source: command line
+Option left: name:-spinbranch value: 0.785398 source: command line
+Option left: name:-stagres value: 100 source: command line
+Option left: name:-tanevery value: 1 source: command line
+Option left: name:-tend value: 60 source: command line
+Option left: name:-tolres value: 1e-6 source: command line
+Option left: name:-tstop value: 1400 source: command line
+Option left: name:-v value: 0 source: command line
+Option left: name:-vc value: 2 source: command line
+Option left: name:-vtkevery value: 10 source: command line
